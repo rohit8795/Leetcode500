@@ -1,7 +1,29 @@
 class Solution {
 public:
     int numSubarrayProductLessThanK(vector<int>& nums, int k) {
-        //Methoid -1;
+        // <------------- Methoid -1 ----------------->
+        // TIME COMPLEXITY = O(N)
+        // if(k<=1) return 0;
+        // int n = nums.size();
+        // int count = 0;
+        // int i = 0;
+        // int j = 0;
+        // int product = 1;
+        // while(j<n)
+        // {
+        //     product = product*nums[j];
+        //     while(product>=k)
+        //     {
+        //         product /= nums[i];
+        //         i++;
+        //     }
+        //     count += j-i+1;
+        //     j++;
+        // }
+        // return count;
+
+        // <------------- Methoid -2 ----------------->
+        // TIME COMPLEXITY = O(N)
         if(k<=1) return 0;
         int n = nums.size();
         int count = 0;
@@ -13,15 +35,23 @@ public:
             product = product*nums[j];
             while(product>=k)
             {
+                count += (j-i);
                 product /= nums[i];
                 i++;
             }
-            count += j-i+1;
             j++;
         }
+        while(i<n)
+        {
+            count += (j-i);
+            //product /= nums[i];
+            i++;
+        }
         return count;
-        
-        //Methos -2
+
+
+        // <------------ Methos - 3 ----------------->
+        // TIME COMPLEXITY = O(N^2)
         // if(k<=1) return 0;
         // int product;
         // int n = nums.size();
