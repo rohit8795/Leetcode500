@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<vector<int>> generateMatrix(int n) {
-        vector<vector<int>>ans(n,vector<int>(n,-1));
+        vector<vector<int>>ans(n,vector<int>(n,0));
         int left = 0;
         int right = n-1;
         int top = 0;
