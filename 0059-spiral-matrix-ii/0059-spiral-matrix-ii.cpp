@@ -16,8 +16,7 @@ public:
                 //row constant and column vary
                 for(int i = left ; i<=right ; i++)
                 {
-                    ans[top][i] = m;
-                    m++;
+                    ans[top][i] = m++;
                 }
                 top++;
             }
@@ -28,8 +27,7 @@ public:
                 //column constant and row vary 
                 for(int i = top ; i <= down ; i++)
                 {
-                    ans[i][right] = m;
-                    m++;
+                    ans[i][right] = m++;
                 }
                 right--;
             }
@@ -40,8 +38,7 @@ public:
                 //row constant but column vary
                 for(int i = right ; i >= left ; i--)
                 {
-                    ans[down][i]=m;
-                    m++;
+                    ans[down][i]=m++;
                 }
                 down--;
             }
@@ -52,23 +49,14 @@ public:
                 // column constant but row vary
                 for(int i = down ; i>=top ;i--)
                 {
-                    ans[i][left] = m;
-                    m++;
+                    ans[i][left] = m++;
                 }
                 left++;
             }
             dir++;
             if(dir>3) dir = 0;
         }
-        for(int i = 0 ; i < n ; i++)
-        {
-            for(int j = 0 ; j < n ; j++)
-            {
-                cout<<ans[i][j]<<" ";
-            }
-            cout<<" Rohit"<<endl;
-        }
-        if(n==1) return {{1}};
+        //if(n==1) return {{1}};
         return ans;
     }
 };
