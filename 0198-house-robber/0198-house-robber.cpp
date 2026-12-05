@@ -1,5 +1,6 @@
 class Solution {
 public:
+    /*
     int solve(vector<int>& nums , int i , int n , vector<int>& dp)
     {
         if(i>=n)
@@ -14,14 +15,16 @@ public:
         int skip = solve(nums,i+1,n,dp);
         return dp[i] = max(steal , skip);
     }
+    */
 
     int rob(vector<int>& nums) {
         // RECURSION + MOMOIZATION CODE 
 
-        int n = nums.size();
-        vector<int> dp(n+1 , -1);
-        return solve(nums , 0 , n , dp);
+        // int n = nums.size();
+        // vector<int> dp(n+1 , -1);
+        // return solve(nums , 0 , n , dp);
 
+        // <----------- Method No -2 -------------->
 
         //BOTTOM-UP APPROCH
 
@@ -36,5 +39,23 @@ public:
         //     dp[i] = max(steal , skip);
         // }
         // return dp[n];
+
+        // <--------------- Method No -3 -------------------->
+        // Using constant space
+        int n = nums.size();
+        if(n==1) return nums[0];
+        if(n==2) return max(nums[0],nums[1]);
+        int prev = nums[0];
+        int prevPrev = 0;
+        int temp;
+        for(int i = 2 ; i <=n ;i++)
+        {
+            int skip = prev;
+            int steal = nums[i-1]+prevPrev;
+            temp = max(skip,steal);
+            prevPrev = prev;
+            prev = temp;
+        }
+        return temp;
     }
 };
