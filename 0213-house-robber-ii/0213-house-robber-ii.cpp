@@ -18,20 +18,20 @@ public:
 
 
     // Function for Method number -3 using constant space
-    // int solve(int left , int right , vector<int>& nums)
-    // {
-    //     int prev = 0;
-    //     int prevPrev = 0;
-    //     for(int i = left ; i <= right ; i++)
-    //     {
-    //         int skip = prev;
-    //         int steal = nums[i]+prevPrev;
-    //         int temp = max(skip,steal);
-    //         pervPrev = prev;
-    //         prev = temp;
-    //     }
-    //     return prev;
-    // }
+    int solve(int left , int right , vector<int>& nums)
+    {
+        int prev = 0;
+        int prevPrev = 0;
+        for(int i = left ; i <= right ; i++)
+        {
+            int skip = prev;
+            int steal = nums[i]+prevPrev;
+            int temp = max(skip,steal);
+            prevPrev = prev;
+            prev = temp;
+        }
+        return prev;
+    }
     int rob(vector<int>& nums) {
         // <---------- Method - 1 ---------------->
         // Top Down Approch
@@ -77,37 +77,47 @@ public:
 
         // Using constant Space
 
+    //     int n = nums.size();
+    //     if(n==1) return nums[0];
+    //     int prevPrev = 0;
+    //     int prev = 0;
+
+    //     // Case -1 (Take first House : hance skip last house)
+    //     for(int i = 0 ; i <= n-2 ; i++)
+    //     {
+    //         int skip = prev;
+    //         int steal = nums[i]+prevPrev;
+    //         int temp = max(skip,steal);
+    //         prevPrev = prev;
+    //         prev = temp;
+    //     }
+
+    //     int result1 = prev;
+
+    //     // Case -2 (Skip first house : hance take last house)
+    //     prevPrev = 0;
+    //     prev = 0;
+    //     for(int i = 1 ; i <= n-1 ; i++)
+    //     {
+    //         int skip = prev;
+    //         int steal = nums[i] + prevPrev;
+    //         int temp = max(skip,steal);
+    //         prevPrev = prev;
+    //         prev = temp;
+    //     }
+
+    //     int result2 = prev;
+
+    //     return max(result1,result2);
+    // }
+
+    //<----------- Method - 3 ------------------->
+    // using constent space with the help of function 
+
         int n = nums.size();
         if(n==1) return nums[0];
-        int prevPrev = 0;
-        int prev = 0;
-
-        // Case -1;
-        for(int i = 0 ; i <= n-2 ; i++)
-        {
-            int skip = prev;
-            int steal = nums[i]+prevPrev;
-            int temp = max(skip,steal);
-            prevPrev = prev;
-            prev = temp;
-        }
-
-        int result1 = prev;
-
-        // Case -2;
-        prevPrev = 0;
-        prev = 0;
-        for(int i = 1 ; i <= n-1 ; i++)
-        {
-            int skip = prev;
-            int steal = nums[i] + prevPrev;
-            int temp = max(skip,steal);
-            prevPrev = prev;
-            prev = temp;
-        }
-
-        int result2 = prev;
-
-        return max(result1,result2);
+        int x = solve(0,n-2,nums);
+        int y = solve(1,n-1,nums);
+        return max(x,y);
     }
 };
