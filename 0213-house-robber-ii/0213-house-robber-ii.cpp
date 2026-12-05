@@ -19,9 +19,11 @@ public:
         if(n==1) return nums[0];
         if(n==2) return max(nums[0],nums[1]);
         vector<int> dp1(n+1 , -1);
-        vector<int> dp2(n+1 , -1);
+        //vector<int> dp2(n+1 , -1);
         int x = solve(nums , 0 , n-2 , dp1);
-        int y = solve(nums , 1 , n-1 , dp2);
+        dp1.clear(); // this step is extra to save O(n) space 
+        dp1.resize(n+1,-1); // this line help us to resize or reinitialize the vector 
+        int y = solve(nums , 1 , n-1 , dp1);
         return max(x,y);
     }
 };
