@@ -6,7 +6,6 @@ public:
         int cnt = 0;
         int i = 0;
         int j = 0;
-        if(n==1) return 1;
         unordered_set<char>st;
         while(j<n)
         {
