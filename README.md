@@ -51,6 +51,7 @@
 | [1470-shuffle-the-array](https://github.com/rp0373365/Leetcode500/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/rp0373365/Leetcode500/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/rp0373365/Leetcode500/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rp0373365/Leetcode500/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1929-concatenation-of-array](https://github.com/rp0373365/Leetcode500/tree/master/1929-concatenation-of-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/2094-finding-3-digit-even-numbers) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/rp0373365/Leetcode500/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -409,6 +410,7 @@
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rp0373365/Leetcode500/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2326-spiral-matrix-iv](https://github.com/rp0373365/Leetcode500/tree/master/2326-spiral-matrix-iv) |
 ## Bucket Sort
 |  |
