@@ -27,9 +27,11 @@ public:
         {
             if((temp->val>a->val && temp->val>temp->next->val) || (temp->val<a->val && temp->val<temp->next->val))
             {
+                // this is calculating maxDistance
                 if(fidx ==-1) fidx = idx;
                 else sidx = idx;
 
+                // this calculating minDistance 
                 f = s;
                 s = idx;
                 if(f!=-1)
