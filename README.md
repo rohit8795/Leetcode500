@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/rp0373365/Leetcode500/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/rp0373365/Leetcode500/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/rp0373365/Leetcode500/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/rp0373365/Leetcode500/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/rp0373365/Leetcode500/tree/master/0075-sort-colors) |
@@ -166,6 +167,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/rp0373365/Leetcode500/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/rp0373365/Leetcode500/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/rp0373365/Leetcode500/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/rp0373365/Leetcode500/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/rp0373365/Leetcode500/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/rp0373365/Leetcode500/tree/master/0202-happy-number) |
@@ -403,6 +405,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/rp0373365/Leetcode500/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
