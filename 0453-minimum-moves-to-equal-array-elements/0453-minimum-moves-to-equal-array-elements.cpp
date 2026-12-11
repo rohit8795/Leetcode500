@@ -37,9 +37,9 @@ public:
         int mn = *min_element(nums.begin(),nums.end());
         for(int i = 0 ; i < nums.size() ; i++)
         {
-            sum += mn-nums[i];
+            sum += nums[i]-mn;
         }
-        return abs(sum);
+        return sum;
 
         //Method - 3
 
