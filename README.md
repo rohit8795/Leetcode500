@@ -48,6 +48,7 @@
 | [1052-grumpy-bookstore-owner](https://github.com/rp0373365/Leetcode500/tree/master/1052-grumpy-bookstore-owner) |
 | [1207-unique-number-of-occurrences](https://github.com/rp0373365/Leetcode500/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rp0373365/Leetcode500/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rp0373365/Leetcode500/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rp0373365/Leetcode500/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/rp0373365/Leetcode500/tree/master/1470-shuffle-the-array) |
@@ -219,6 +220,7 @@
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/rp0373365/Leetcode500/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0977-squares-of-a-sorted-array) |
+| [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rp0373365/Leetcode500/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/2094-finding-3-digit-even-numbers) |
 | [3467-transform-array-by-parity](https://github.com/rp0373365/Leetcode500/tree/master/3467-transform-array-by-parity) |
@@ -420,6 +422,7 @@
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rp0373365/Leetcode500/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2326-spiral-matrix-iv](https://github.com/rp0373365/Leetcode500/tree/master/2326-spiral-matrix-iv) |
 ## Bucket Sort
