@@ -67,6 +67,7 @@
 | [2744-find-maximum-number-of-string-pairs](https://github.com/rp0373365/Leetcode500/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/rp0373365/Leetcode500/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/rp0373365/Leetcode500/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3446-sort-matrix-by-diagonals](https://github.com/rp0373365/Leetcode500/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/rp0373365/Leetcode500/tree/master/3467-transform-array-by-parity) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/3483-unique-3-digit-even-numbers) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/rp0373365/Leetcode500/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
@@ -227,6 +228,7 @@
 | [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rp0373365/Leetcode500/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/2094-finding-3-digit-even-numbers) |
+| [3446-sort-matrix-by-diagonals](https://github.com/rp0373365/Leetcode500/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/rp0373365/Leetcode500/tree/master/3467-transform-array-by-parity) |
 ## String
 |  |
@@ -432,6 +434,7 @@
 | [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rp0373365/Leetcode500/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2326-spiral-matrix-iv](https://github.com/rp0373365/Leetcode500/tree/master/2326-spiral-matrix-iv) |
+| [3446-sort-matrix-by-diagonals](https://github.com/rp0373365/Leetcode500/tree/master/3446-sort-matrix-by-diagonals) |
 ## Bucket Sort
 |  |
 | ------- |
