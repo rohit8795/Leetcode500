@@ -1,6 +1,7 @@
 class Solution {
 public:
     int trap(vector<int>& height) {
+        //Method 1 (Using Two Pointer)
         int n = height.size();
         vector<int>left_max(n,0);
         vector<int>right_max(n,0);
