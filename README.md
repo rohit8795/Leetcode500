@@ -37,6 +37,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rp0373365/Leetcode500/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/rp0373365/Leetcode500/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/rp0373365/Leetcode500/tree/master/0496-next-greater-element-i) |
+| [0498-diagonal-traverse](https://github.com/rp0373365/Leetcode500/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/rp0373365/Leetcode500/tree/master/0503-next-greater-element-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/rp0373365/Leetcode500/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
@@ -166,6 +167,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
+| [0498-diagonal-traverse](https://github.com/rp0373365/Leetcode500/tree/master/0498-diagonal-traverse) |
 | [1929-concatenation-of-array](https://github.com/rp0373365/Leetcode500/tree/master/1929-concatenation-of-array) |
 | [2326-spiral-matrix-iv](https://github.com/rp0373365/Leetcode500/tree/master/2326-spiral-matrix-iv) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/rp0373365/Leetcode500/tree/master/2744-find-maximum-number-of-string-pairs) |
@@ -422,6 +424,7 @@
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0498-diagonal-traverse](https://github.com/rp0373365/Leetcode500/tree/master/0498-diagonal-traverse) |
 | [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/rp0373365/Leetcode500/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2326-spiral-matrix-iv](https://github.com/rp0373365/Leetcode500/tree/master/2326-spiral-matrix-iv) |
