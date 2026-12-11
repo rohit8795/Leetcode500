@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/rp0373365/Leetcode500/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/rp0373365/Leetcode500/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/rp0373365/Leetcode500/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/rp0373365/Leetcode500/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/rp0373365/Leetcode500/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/rp0373365/Leetcode500/tree/master/0059-spiral-matrix-ii) |
@@ -75,6 +76,7 @@
 | [0015-3sum](https://github.com/rp0373365/Leetcode500/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rp0373365/Leetcode500/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/rp0373365/Leetcode500/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/rp0373365/Leetcode500/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/rp0373365/Leetcode500/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/rp0373365/Leetcode500/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rp0373365/Leetcode500/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -275,6 +277,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rp0373365/Leetcode500/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rp0373365/Leetcode500/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/rp0373365/Leetcode500/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rp0373365/Leetcode500/tree/master/0144-binary-tree-preorder-traversal) |
@@ -311,6 +314,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rp0373365/Leetcode500/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/rp0373365/Leetcode500/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/rp0373365/Leetcode500/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/rp0373365/Leetcode500/tree/master/0213-house-robber-ii) |
@@ -473,6 +477,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rp0373365/Leetcode500/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/rp0373365/Leetcode500/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/rp0373365/Leetcode500/tree/master/0503-next-greater-element-ii) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rp0373365/Leetcode500/tree/master/2487-remove-nodes-from-linked-list) |
