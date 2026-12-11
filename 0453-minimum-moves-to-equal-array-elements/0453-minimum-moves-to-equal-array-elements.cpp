@@ -33,16 +33,24 @@ public:
         // return cnt;
 
         // Method - 2 : TIME COMPLEXITY (N)
-        int sum = 0;
-        int mn = *min_element(nums.begin(),nums.end());
-        for(int i = 0 ; i < nums.size() ; i++)
-        {
-            sum += nums[i]-mn;
-        }
-        return sum;
+        // int sum = 0;
+        // int mn = *min_element(nums.begin(),nums.end());
+        // for(int i = 0 ; i < nums.size() ; i++)
+        // {
+        //     sum += nums[i]-mn;
+        // }
+        // return sum;
 
         //Method - 3
-
+        long long n = nums.size();
+        long long min_el = LLONG_MAX;
+        long long sum = 0;
+        for(int i = 0 ; i < n ; i++)
+        {
+            sum += (long long)(nums[i]);
+            min_el = min(min_el,(long long)nums[i]);
+        }
+        return (int)(sum-(n*min_el));
         // long long sum = accumulate(nums.begin(),nums.end(),0);
         // int mn = *min_element(nums.begin(),nums.end());
         // return ((sum)-(nums.size()*mn));
