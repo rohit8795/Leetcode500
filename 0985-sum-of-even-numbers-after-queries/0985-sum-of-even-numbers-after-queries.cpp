@@ -47,7 +47,7 @@ public:
         vector<int>ans;
         // Calculate the Sum of all even number from nums
         for(int &x : nums) if(x%2==0) evenSum += x;
-        for(vector<int> v : queries)
+        for(vector<int> &v : queries)
         {
             int val = v[0];
             int idx = v[1];
