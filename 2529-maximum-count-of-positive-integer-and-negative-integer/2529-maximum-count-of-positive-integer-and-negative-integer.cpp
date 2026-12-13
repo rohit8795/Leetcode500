@@ -1,7 +1,7 @@
 class Solution {
 public:
     int maximumCount(vector<int>& nums) {
-        // Method - 1 (Time complexity : O(n))
+        // Method - 1 (Time complexity : Linear : O(n))
         int pos_cnt = 0;
         int neg_cnt = 0;
         int n = nums.size();
