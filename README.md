@@ -42,6 +42,7 @@
 | [0498-diagonal-traverse](https://github.com/rp0373365/Leetcode500/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/rp0373365/Leetcode500/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/rp0373365/Leetcode500/tree/master/0523-continuous-subarray-sum) |
+| [0540-single-element-in-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0540-single-element-in-a-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/rp0373365/Leetcode500/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/rp0373365/Leetcode500/tree/master/0704-binary-search) |
@@ -124,6 +125,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/rp0373365/Leetcode500/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rp0373365/Leetcode500/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0540-single-element-in-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/rp0373365/Leetcode500/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
