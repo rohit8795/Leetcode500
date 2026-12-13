@@ -43,6 +43,7 @@
 | [0523-continuous-subarray-sum](https://github.com/rp0373365/Leetcode500/tree/master/0523-continuous-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/rp0373365/Leetcode500/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
+| [0704-binary-search](https://github.com/rp0373365/Leetcode500/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/rp0373365/Leetcode500/tree/master/0724-find-pivot-index) |
 | [0973-k-closest-points-to-origin](https://github.com/rp0373365/Leetcode500/tree/master/0973-k-closest-points-to-origin) |
@@ -122,6 +123,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/rp0373365/Leetcode500/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
+| [0704-binary-search](https://github.com/rp0373365/Leetcode500/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/rp0373365/Leetcode500/tree/master/1004-max-consecutive-ones-iii) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rp0373365/Leetcode500/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
