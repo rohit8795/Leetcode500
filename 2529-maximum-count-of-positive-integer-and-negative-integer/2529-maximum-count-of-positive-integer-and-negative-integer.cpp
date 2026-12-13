@@ -40,20 +40,23 @@ public:
         // return max(n-firstPos , firstNeg);
 
         // Method  No - 3 : Using lambda capture 
-        // auto lambdaP = [](int num)
-        // {
-        //     return num>=1;
-        // }
-        // auto lambdaN = [](int num)
-        // {
-        //     return num<
-        // }
+        auto lambdaP = [](int num)
+        {
+            return num>0;
+        };
+        auto lambdaN = [](int num)
+        {
+            return num<0;
+        };
+        int countPositive = count_if(nums.begin() , nums.end() , lambdaP);
+        int countNegitive = count_if(nums.begin() , nums.end() , lambdaN);
+        return max(countPositive , countNegitive);
 
 
         // Method Mo - 4 : Using Binary Search;
-        int n = nums.size();
-        int x = Lower_Bound(nums , 1);
-        int y = Lower_Bound(nums , 0);
-        return max(n-x , y);
+        // int n = nums.size();
+        // int x = Lower_Bound(nums , 1);
+        // int y = Lower_Bound(nums , 0);
+        // return max(n-x , y);
     }
 };
