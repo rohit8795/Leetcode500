@@ -1,5 +1,26 @@
 class Solution {
 public:
+    int Lower_Bound(vector<int>& nums , int target)
+    {
+        int n = nums.size();
+        int low = 0;
+        int high = n-1;
+        int result = n;
+        while(low<=high)
+        {
+            int mid = low + (high-low)/2;
+
+            if(nums[mid]<target)
+            {
+                low = mid + 1;
+            }
+            else{
+                result = mid;
+                high = mid-1;
+            }
+        }
+        return result;
+    }
     int maximumCount(vector<int>& nums) {
         // Method - 1 (Time complexity : Linear : O(n))
         // int pos_cnt = 0;
@@ -13,31 +34,26 @@ public:
         // return max(pos_cnt,neg_cnt);
 
         // Method - 2
-        int n = nums.size();
-        int firstPos = lower_bound(nums.begin() , nums.end() , 1)-nums.begin();
-        int firstNeg = lower_bound(nums.begin() , nums.end() , 0)-nums.begin();
-        return max(n-firstPos , firstNeg);
-
-        // find positive and negative index
-        // int posIdx = -1;
-        // int negIdx = -1;
         // int n = nums.size();
-        // int i = 0; 
-        // int j = n-1;
-        // // positive Index;
-        // while(i<j)
-        // {
-        //     int mid = i + (j-i)/2;
+        // int firstPos = lower_bound(nums.begin() , nums.end() , 1)-nums.begin();
+        // int firstNeg = lower_bound(nums.begin() , nums.end() , 0)-nums.begin();
+        // return max(n-firstPos , firstNeg);
 
-        //     if(nums[mid]>0 && mid>0 && nums[mid-1]<=0)
-        //     {
-        //         posIdx = mid;
-        //         break;
-        //     }
-        //     else if(nums[mid]<=0) i = mid + 1;
-        //     else j = mid-1;
+        // Method  No - 3 : Using lambda capture 
+        // auto lambdaP = [](int num)
+        // {
+        //     return num>=1;
         // }
-        // cout<<posIdx;
-        // return 3;
+        // auto lambdaN = [](int num)
+        // {
+        //     return num<
+        // }
+
+
+        // Method Mo - 4 : Using Binary Search;
+        int n = nums.size();
+        int x = Lower_Bound(nums , 1);
+        int y = Lower_Bound(nums , 0);
+        return max(n-x , y);
     }
 };
