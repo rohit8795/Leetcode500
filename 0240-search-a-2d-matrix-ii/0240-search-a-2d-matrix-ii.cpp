@@ -1,36 +1,21 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        // Method No - 1 : Brute Force : Time Complexity O(n^2)
-        // int n = matrix.size();
-        // int m = matrix[0].size();
-        // for(int i = 0 ; i < n ; i++)
-        // {
-        //     for(int j = 0 ; j < m ; j++)
-        //     {
-        //         if(matrix[i][j] == target) return true;
-        //     }
-        // }
-        // return false;
-
-        // Method No - 2 : Optimal Solution : Time Complexity : O(log(n))
         int n = matrix.size();
         int m = matrix[0].size();
-        int low = 0; 
-        int high = m-1;
-        while(low < n && high>=0)
+        int row = 0 ; 
+        int col = m-1;
+        while(row < n && col >= 0)
         {
-            if(matrix[low][high] < target)
+            if(matrix[row][col] < target)
             {
-                low++;
+                row++;
             }
-            else if(matrix[low][high] > target)
+            else if(matrix[row][col] > target)
             {
-                high--;
+                col--;
             }
-            else{
-                return true;
-            }
+            else return true;
         }
         return false;
     }
