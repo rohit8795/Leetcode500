@@ -1,12 +1,11 @@
 class Solution {
 public:
-    vector<int> searchRange(vector<int>& nums, int target) {
+    int left_most(vector<int>& nums, int target)
+    {
         int left_most_idx = -1;
-        int right_most_idx = -1;
         int n = nums.size();
         int low = 0;
         int high = n-1;
-        // Calculating left most index :
         while(low<=high)
         {
             int mid = low + (high-low)/2;
@@ -25,9 +24,14 @@ public:
                 low = mid + 1;
             }
         }
-        low = 0;
-        high = n-1;
-        // Calculating left most index :
+        return left_most_idx;
+    }
+    int right_most(vector<int>& nums, int target)
+    {
+        int right_most_idx = -1;
+        int n = nums.size();
+        int low = 0;
+        int high = n-1;
         while(low<=high)
         {
             int mid = low + (high-low)/2;
@@ -46,6 +50,11 @@ public:
                 low = mid + 1;
             }
         }
+        return right_most_idx;
+    }
+    vector<int> searchRange(vector<int>& nums, int target) {
+        int left_most_idx = left_most(nums,target);
+        int right_most_idx = right_most(nums,target);
         if(left_most_idx != -1 && right_most_idx != -1)
         {
             return {left_most_idx,right_most_idx};
