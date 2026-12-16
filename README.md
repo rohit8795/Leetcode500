@@ -53,6 +53,7 @@
 | [0704-binary-search](https://github.com/rp0373365/Leetcode500/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/rp0373365/Leetcode500/tree/master/0724-find-pivot-index) |
+| [0896-monotonic-array](https://github.com/rp0373365/Leetcode500/tree/master/0896-monotonic-array) |
 | [0973-k-closest-points-to-origin](https://github.com/rp0373365/Leetcode500/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0977-squares-of-a-sorted-array) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/rp0373365/Leetcode500/tree/master/0985-sum-of-even-numbers-after-queries) |
