@@ -81,6 +81,7 @@
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/rp0373365/Leetcode500/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/rp0373365/Leetcode500/tree/master/2744-find-maximum-number-of-string-pairs) |
 | [2942-find-words-containing-character](https://github.com/rp0373365/Leetcode500/tree/master/2942-find-words-containing-character) |
+| [2951-find-the-peaks](https://github.com/rp0373365/Leetcode500/tree/master/2951-find-the-peaks) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/rp0373365/Leetcode500/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/rp0373365/Leetcode500/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3446-sort-matrix-by-diagonals](https://github.com/rp0373365/Leetcode500/tree/master/3446-sort-matrix-by-diagonals) |
@@ -430,6 +431,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/rp0373365/Leetcode500/tree/master/0204-count-primes) |
 | [2094-finding-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/2094-finding-3-digit-even-numbers) |
+| [2951-find-the-peaks](https://github.com/rp0373365/Leetcode500/tree/master/2951-find-the-peaks) |
 | [3483-unique-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/3483-unique-3-digit-even-numbers) |
 ## Number Theory
 |  |
