@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> findDuplicates(vector<int>& nums) {
-        // Mehd No - 1
+        // Mehd No - 1 : Time complexity O(n) : Space Complexity : O(n)
         // vector<int>ans;
         // unordered_map<int,int>mp;
         // for(auto &a : nums)
@@ -14,7 +14,7 @@ public:
         // }
         // return ans;
 
-        // Method No - 2 
+        // Method No - 2 : Time Complexity : O(n) : Space Complexity : O(1);
         int n = nums.size();
         vector<int>ans;
         int i = 0;
