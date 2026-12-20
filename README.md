@@ -59,6 +59,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/rp0373365/Leetcode500/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/rp0373365/Leetcode500/tree/master/0896-monotonic-array) |
+| [0922-sort-array-by-parity-ii](https://github.com/rp0373365/Leetcode500/tree/master/0922-sort-array-by-parity-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/rp0373365/Leetcode500/tree/master/0930-binary-subarrays-with-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/rp0373365/Leetcode500/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0977-squares-of-a-sorted-array) |
@@ -127,6 +128,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/rp0373365/Leetcode500/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/rp0373365/Leetcode500/tree/master/0876-middle-of-the-linked-list) |
+| [0922-sort-array-by-parity-ii](https://github.com/rp0373365/Leetcode500/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0977-squares-of-a-sorted-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/rp0373365/Leetcode500/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rp0373365/Leetcode500/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -282,6 +284,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rp0373365/Leetcode500/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0645-set-mismatch](https://github.com/rp0373365/Leetcode500/tree/master/0645-set-mismatch) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
+| [0922-sort-array-by-parity-ii](https://github.com/rp0373365/Leetcode500/tree/master/0922-sort-array-by-parity-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/rp0373365/Leetcode500/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0977-squares-of-a-sorted-array) |
 | [1329-sort-the-matrix-diagonally](https://github.com/rp0373365/Leetcode500/tree/master/1329-sort-the-matrix-diagonally) |
