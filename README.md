@@ -84,6 +84,7 @@
 | [2007-find-original-array-from-doubled-array](https://github.com/rp0373365/Leetcode500/tree/master/2007-find-original-array-from-doubled-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/2094-finding-3-digit-even-numbers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rp0373365/Leetcode500/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/rp0373365/Leetcode500/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/rp0373365/Leetcode500/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/rp0373365/Leetcode500/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/rp0373365/Leetcode500/tree/master/2270-number-of-ways-to-split-array) |
@@ -294,6 +295,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rp0373365/Leetcode500/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2007-find-original-array-from-doubled-array](https://github.com/rp0373365/Leetcode500/tree/master/2007-find-original-array-from-doubled-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/rp0373365/Leetcode500/tree/master/2094-finding-3-digit-even-numbers) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/rp0373365/Leetcode500/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3446-sort-matrix-by-diagonals](https://github.com/rp0373365/Leetcode500/tree/master/3446-sort-matrix-by-diagonals) |
 | [3467-transform-array-by-parity](https://github.com/rp0373365/Leetcode500/tree/master/3467-transform-array-by-parity) |
 ## String
