@@ -58,6 +58,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/rp0373365/Leetcode500/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/rp0373365/Leetcode500/tree/master/0896-monotonic-array) |
+| [0930-binary-subarrays-with-sum](https://github.com/rp0373365/Leetcode500/tree/master/0930-binary-subarrays-with-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/rp0373365/Leetcode500/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/rp0373365/Leetcode500/tree/master/0977-squares-of-a-sorted-array) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/rp0373365/Leetcode500/tree/master/0985-sum-of-even-numbers-after-queries) |
@@ -175,6 +176,7 @@
 | [0523-continuous-subarray-sum](https://github.com/rp0373365/Leetcode500/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/rp0373365/Leetcode500/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/rp0373365/Leetcode500/tree/master/0645-set-mismatch) |
+| [0930-binary-subarrays-with-sum](https://github.com/rp0373365/Leetcode500/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/rp0373365/Leetcode500/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rp0373365/Leetcode500/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2007-find-original-array-from-doubled-array](https://github.com/rp0373365/Leetcode500/tree/master/2007-find-original-array-from-doubled-array) |
@@ -247,6 +249,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/rp0373365/Leetcode500/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/rp0373365/Leetcode500/tree/master/0724-find-pivot-index) |
+| [0930-binary-subarrays-with-sum](https://github.com/rp0373365/Leetcode500/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/rp0373365/Leetcode500/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/rp0373365/Leetcode500/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/rp0373365/Leetcode500/tree/master/2256-minimum-average-difference) |
@@ -507,6 +510,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/rp0373365/Leetcode500/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/rp0373365/Leetcode500/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/rp0373365/Leetcode500/tree/master/0713-subarray-product-less-than-k) |
+| [0930-binary-subarrays-with-sum](https://github.com/rp0373365/Leetcode500/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/rp0373365/Leetcode500/tree/master/1004-max-consecutive-ones-iii) |
 | [1052-grumpy-bookstore-owner](https://github.com/rp0373365/Leetcode500/tree/master/1052-grumpy-bookstore-owner) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rp0373365/Leetcode500/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
