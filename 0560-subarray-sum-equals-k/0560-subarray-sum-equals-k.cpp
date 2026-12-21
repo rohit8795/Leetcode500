@@ -32,7 +32,7 @@ public:
             sum = sum+nums[i];
             if(mp.find(sum-k) != mp.end())
             {
-                ans = ans + mp[sum-k];
+                ans += mp[sum-k];
             }
             mp[sum]++;
         }
